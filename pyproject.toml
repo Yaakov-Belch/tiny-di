@@ -1,7 +1,7 @@
 [project]
 name = "tiny-fastapi-di"
-version = "0.2.1"
-description = "Production-ready async dependency injection. FastAPI-compatible patterns in ~220 lines."
+version = "0.2.2"
+description = "[DEPRECATED - no longer maintained] Production-ready async dependency injection. FastAPI-compatible patterns in ~220 lines."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
@@ -12,7 +12,7 @@ authors = [
     { name = "Claude (Anthropic)" },
 ]
 classifiers = [
-    "Development Status :: 4 - Beta",
+    "Development Status :: 7 - Inactive",
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
