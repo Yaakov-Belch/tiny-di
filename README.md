@@ -1,8 +1,8 @@
-# ⚠️ This project has been deprecated
+# ⚠️ This project is no longer maintained
 
-**This package is no longer maintained.** Its functionality has been incorporated into [semifun](https://github.com/Yaakov-Belch/semifun).
+**This package will not receive future updates.** It remains usable as-is.
 
-Please use `pip install semifun` instead.
+The author's current dependency injection work is in [semifun](https://github.com/Yaakov-Belch/semifun), which is a different library with a broader scope — not a drop-in replacement.
 
 ---
 
