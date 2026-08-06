@@ -1,3 +1,11 @@
+# ⚠️ This project has been deprecated
+
+**This package is no longer maintained.** Its functionality has been incorporated into [semifun](https://github.com/Yaakov-Belch/semifun).
+
+Please use `pip install semifun` instead.
+
+---
+
 # tiny-fastapi-di
 
 Production-ready async dependency injection in ~220 lines. FastAPI-compatible patterns, minimal code, no hidden complexity.
